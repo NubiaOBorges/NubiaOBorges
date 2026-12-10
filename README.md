@@ -17,7 +17,7 @@ entenda, com gráficos, relatórios e apresentações claras.
 | Projeto | O que mostra |
 |---|---|
 | [Análise regional Olist: frete × prazo por estado](https://github.com/NubiaOBorges/olist-analise-regional) | Análise autoral e visualização com Python |
-| Tech Challenge Olist: relatório e apresentação | Data storytelling para investidores (em breve) |
+| [Tech Challenge Olist: relatório e apresentação](https://github.com/NubiaOBorges/olist-tech-challenge) | Data storytelling para investidores, com [vídeo](https://youtu.be/iQU_RM5jCGg) |
 
 ### Contato
 [LinkedIn](https://www.linkedin.com/in/nubia-borges-981440238/) ·
