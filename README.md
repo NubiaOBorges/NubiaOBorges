@@ -16,7 +16,7 @@ entenda, com gráficos, relatórios e apresentações claras.
 ### Projetos
 | Projeto | O que mostra |
 |---|---|
-| Análise regional Olist: frete × prazo por estado | Análise autoral e visualização (em breve) |
+| [Análise regional Olist: frete × prazo por estado](https://github.com/NubiaOBorges/olist-analise-regional) | Análise autoral e visualização com Python |
 | Tech Challenge Olist: relatório e apresentação | Data storytelling para investidores (em breve) |
 
 ### Contato
